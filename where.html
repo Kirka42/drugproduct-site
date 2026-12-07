@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Где купить – Другой продукт</title>
+  <meta name="description" content="Торговые сети, в которых продаётся продукция Другой продукт.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <a href="index.html" class="logo"><span class="logo-mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19 13 11"/></svg></span>Другой продукт</a>
+    <nav class="nav" id="nav">
+      <a href="about.html">О компании</a>
+      <a href="products.html">Продукция</a>
+      <a href="where.html" class="active">Где купить</a>
+      <a href="partners.html">Партнёрам</a>
+      <a href="recipes.html">Рецепты</a>
+      <a href="news.html">Новости</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <a href="where.html" class="btn btn-primary btn-small">Где купить</a>
+      <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main class="container">
+  <div class="page-title">
+    <h1>Где купить</h1>
+  </div>
+
+  <div class="buy">
+    <div>
+      <form class="buy-search" id="shopSearch" onsubmit="return false;">
+        <input class="input" id="shopCity" name="city" type="text" placeholder="Ваш город" aria-label="Ваш город">
+        <button class="btn btn-primary" type="submit">Найти</button>
+      </form>
+
+      <div class="buy-list" id="shopList">
+        <h3>Торговые сети</h3>
+        <div class="shop"><div class="shop-chain"><img src="img/partner/magnit.jpg" alt="Магнит"><strong>Магнит</strong></div><span class="card-meta">в продаже</span></div>
+        <div class="shop"><div class="shop-chain"><img src="img/partner/vkusvill.jpg" alt="ВкусВилл"><strong>ВкусВилл</strong></div><span class="card-meta">в продаже</span></div>
+        <div class="shop"><div class="shop-chain"><img src="img/partner/lenta.jpg" alt="Лента"><strong>Лента</strong></div><span class="card-meta">в продаже</span></div>
+        <div class="shop"><div class="shop-chain"><img src="img/partner/perekryostok.jpg" alt="Перекрёсток"><strong>Перекрёсток</strong></div><span class="card-meta">в продаже</span></div>
+        <div class="shop"><div class="shop-chain"><img src="img/partner/azbuka-vkusa.jpg" alt="Азбука вкуса"><strong>Азбука вкуса</strong></div><span class="card-meta">в продаже</span></div>
+        <div class="shop"><div class="shop-chain"><img src="img/partner/okey.jpg" alt="О’КЕЙ"><strong>О’КЕЙ</strong></div><span class="card-meta">в продаже</span></div>
+        <div class="shop"><div class="shop-chain"><img src="img/partner/green.jpg" alt="Green"><strong>Green</strong></div><span class="card-meta">в продаже</span></div>
+        <div class="shop"><div class="shop-chain"><img src="img/partner/tabris.jpg" alt="Табрис"><strong>Табрис</strong></div><span class="card-meta">в продаже</span></div>
+      </div>
+      <p class="card-meta" id="shopHint" style="margin-top:14px;"></p>
+    </div>
+
+    <div>
+      <div class="photo photo-img map-img">
+        <img src="img/map-fake.svg" alt="Условная карта торговых точек">
+      </div>
+      <p class="card-meta" style="margin-top:8px">Условная карта: точки продаж показаны схематично.</p>
+
+      <div class="contact-card">
+        <h3>Коммерческий отдел</h3>
+        <div class="manager"><strong>Иван Дербенцев</strong><small>сетевые супермаркеты, УФО, СЗФО, ЮФО, СФО, ДФО</small><a href="mailto:i.derbentsev@drugproduct.ru">i.derbentsev@drugproduct.ru</a></div>
+        <div class="manager"><strong>Аурика Веселкина</strong><small>сетевые супермаркеты, Москва, МО, ЦФО</small><a href="mailto:sales2@drugproduct.ru">sales2@drugproduct.ru</a></div>
+        <div class="manager"><strong>Кузнецова Елена</strong><small>сетевые супермаркеты, ПФО, СНГ</small><a href="mailto:sales@drugproduct.ru">sales@drugproduct.ru</a></div>
+        <p><a href="tel:+78007377721">8 (800) 73 77 721</a></p>
+      </div>
+    </div>
+  </div>
+</main>
+<footer class="footer">
+  <div class="container">
+    <div>
+      <strong>ООО «Другой продукт»</strong><br>
+      г. Краснодар, проезд Майский, 16/3, помещение 3
+    </div>
+    <div class="footer-links">
+      <a href="tel:+78007377721">8 (800) 73 77 721</a><span>·</span>
+      <a href="mailto:info@drugproduct.ru">info@drugproduct.ru</a><span>·</span>
+      <a href="privacy.html">Политика конфиденциальности</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

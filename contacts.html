@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты | Другой Продукт - адрес и телефон</title>
+  <meta name="description" content="Свяжитесь с нами: 8 (800) 73 77 721, info@drugproduct.ru. Наш адрес: г. Краснодар, проезд Майский, 16/3. Мы открыты к сотрудничеству!">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <a href="index.html" class="logo"><span class="logo-mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19 13 11"/></svg></span>Другой продукт</a>
+    <nav class="nav" id="nav">
+      <a href="about.html">О компании</a>
+      <a href="products.html">Продукция</a>
+      <a href="where.html">Где купить</a>
+      <a href="partners.html">Партнёрам</a>
+      <a href="recipes.html">Рецепты</a>
+      <a href="news.html">Новости</a>
+      <a href="contacts.html" class="active">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <a href="where.html" class="btn btn-primary btn-small">Где купить</a>
+      <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main class="container">
+  <div class="page-title"><h1>Контакты</h1></div>
+  <div class="contact-grid">
+    <div>
+      <h2>ООО «Другой продукт»</h2>
+      <p>г. Краснодар, проезд Майский, 16/3, помещение 3</p>
+      <p>Телефон: <a href="tel:+78007377721">8 (800) 73 77 721</a></p>
+      <p>E-mail: <a href="mailto:info@drugproduct.ru">info@drugproduct.ru</a></p>
+
+      <h3 style="margin-top:28px">Коммерческий отдел</h3>
+      <div class="manager"><strong>Иван Дербенцев</strong><small>сетевые супермаркеты, УФО, СЗФО, ЮФО, СФО, ДФО</small><a href="mailto:i.derbentsev@drugproduct.ru">i.derbentsev@drugproduct.ru</a></div>
+      <div class="manager"><strong>Аурика Веселкина</strong><small>сетевые супермаркеты, Москва, МО, ЦФО</small><a href="mailto:sales2@drugproduct.ru">sales2@drugproduct.ru</a></div>
+      <div class="manager"><strong>Кузнецова Елена</strong><small>сетевые супермаркеты, ПФО, СНГ</small><a href="mailto:sales@drugproduct.ru">sales@drugproduct.ru</a></div>
+    </div>
+    <form class="form" id="form" action="#" novalidate>
+      <h3>Форма связи</h3>
+      <label>Имя
+        <input class="input" name="name" type="text" required>
+      </label>
+      <label>Телефон или e-mail
+        <input class="input" name="contact" type="text" required>
+      </label>
+      <label>Сообщение
+        <textarea class="input" name="message"></textarea>
+      </label>
+      <label class="consent">
+        <input type="checkbox" name="consent" required>
+        <span>Согласен на обработку персональных данных в соответствии с политикой конфиденциальности</span>
+      </label>
+      <button class="btn btn-primary btn-block" type="submit">Отправить</button>
+      <div class="form-status" id="formStatus">Спасибо! Мы свяжемся с вами.</div>
+    </form>
+  </div>
+</main>
+<footer class="footer">
+  <div class="container">
+    <div>
+      <strong>ООО «Другой продукт»</strong><br>
+      г. Краснодар, проезд Майский, 16/3, помещение 3
+    </div>
+    <div class="footer-links">
+      <a href="tel:+78007377721">8 (800) 73 77 721</a><span>·</span>
+      <a href="mailto:info@drugproduct.ru">info@drugproduct.ru</a><span>·</span>
+      <a href="privacy.html">Политика конфиденциальности</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

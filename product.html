@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Продукт – Другой продукт</title>
+  <meta name="description" content="Состав, пищевая ценность и где купить продукт Другой продукт.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <a href="index.html" class="logo"><span class="logo-mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19 13 11"/></svg></span>Другой продукт</a>
+    <nav class="nav" id="nav">
+      <a href="about.html">О компании</a>
+      <a href="products.html" class="active">Продукция</a>
+      <a href="where.html">Где купить</a>
+      <a href="partners.html">Партнёрам</a>
+      <a href="recipes.html">Рецепты</a>
+      <a href="news.html">Новости</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <a href="where.html" class="btn btn-primary btn-small">Где купить</a>
+      <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main class="container">
+  <p style="padding-top:28px; font-size:14px; color:var(--muted);">
+    <a href="products.html">Продукция</a> / <span id="crumb"></span>
+  </p>
+  <div class="product" id="productRoot"></div>
+</main>
+<footer class="footer">
+  <div class="container">
+    <div>
+      <strong>ООО «Другой продукт»</strong><br>
+      г. Краснодар, проезд Майский, 16/3, помещение 3
+    </div>
+    <div class="footer-links">
+      <a href="tel:+78007377721">8 (800) 73 77 721</a><span>·</span>
+      <a href="mailto:info@drugproduct.ru">info@drugproduct.ru</a><span>·</span>
+      <a href="privacy.html">Политика конфиденциальности</a>
+    </div>
+  </div>
+</footer>
+<script src="js/products.js"></script>
+<script src="js/product.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

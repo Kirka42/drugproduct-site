@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Продукция – Другой продукт</title>
+  <meta name="description" content="Народные намазки, топпинги Невинные закуски, тофу-пудинги и трюфели Другой продукт.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <a href="index.html" class="logo"><span class="logo-mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19 13 11"/></svg></span>Другой продукт</a>
+    <nav class="nav" id="nav">
+      <a href="about.html">О компании</a>
+      <a href="products.html" class="active">Продукция</a>
+      <a href="where.html">Где купить</a>
+      <a href="partners.html">Партнёрам</a>
+      <a href="recipes.html">Рецепты</a>
+      <a href="news.html">Новости</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <a href="where.html" class="btn btn-primary btn-small">Где купить</a>
+      <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main class="container">
+  <div class="catalog" style="padding: 44px 0 60px;">
+    <aside class="filters">
+      <h1 style="font-size:28px; margin-bottom:8px;">Продукция</h1>
+      <h3>Группы</h3>
+      <label class="check"><input type="checkbox" data-filter="group" value="pastes"> Намазки и паштеты</label>
+      <label class="check"><input type="checkbox" data-filter="group" value="snacks"> Топпинги к вину</label>
+      <label class="check"><input type="checkbox" data-filter="group" value="tofu"> Тофу-пудинги</label>
+      <label class="check"><input type="checkbox" data-filter="group" value="truffle"> Трюфели</label>
+
+      <h3>Особенности</h3>
+      <label class="check"><input type="checkbox" data-filter="feature" value="sugar"> Без сахара</label>
+    </aside>
+
+    <div>
+      <div class="catalog-grid" id="catalogGrid">
+        <article class="card" data-group="pastes" data-feature="">
+          <div class="photo photo-img "><img src="img/spreadings/pesto.jpg" alt="Песто с зелёным базиликом" loading="lazy"></div>
+          <div class="card-title">Песто с зелёным базиликом</div>
+          <div class="card-meta">Народные намазки · 480 ккал на 90 г</div>
+          <a href="product.html?id=pesto" class="btn btn-primary btn-small">Подробнее</a>
+        </article>
+        <article class="card" data-group="pastes" data-feature="">
+          <div class="photo photo-img "><img src="img/spreadings/south.jpg" alt="Южная с овощами-гриль" loading="lazy"></div>
+          <div class="card-title">Южная с овощами-гриль</div>
+          <div class="card-meta">Народные намазки · 253 ккал на 100 г</div>
+          <a href="product.html?id=south" class="btn btn-primary btn-small">Подробнее</a>
+        </article>
+        <article class="card" data-group="pastes" data-feature="">
+          <div class="photo photo-img "><img src="img/spreadings/Caucasian.jpg" alt="Кавказская с баклажаном-гриль" loading="lazy"></div>
+          <div class="card-title">Кавказская с баклажаном-гриль</div>
+          <div class="card-meta">Народные намазки · 174 ккал на 100 г</div>
+          <a href="product.html?id=caucasian" class="btn btn-primary btn-small">Подробнее</a>
+        </article>
+        <article class="card" data-group="pastes" data-feature="">
+          <div class="photo photo-img "><img src="img/spreadings/Uralskaya.jpg" alt="Уральская с белыми грибами" loading="lazy"></div>
+          <div class="card-title">Уральская с белыми грибами</div>
+          <div class="card-meta">Народные намазки · 304 ккал на 100 г</div>
+          <a href="product.html?id=uralskaya" class="btn btn-primary btn-small">Подробнее</a>
+        </article>
+        <article class="card" data-group="pastes" data-feature="">
+          <div class="photo photo-img "><img src="img/spreadings/Far-Eastern.jpg" alt="Дальневосточная с морским вкусом" loading="lazy"></div>
+          <div class="card-title">Дальневосточная с морским вкусом</div>
+          <div class="card-meta">Народные намазки · 224 ккал на 100 г</div>
+          <a href="product.html?id=farEastern" class="btn btn-primary btn-small">Подробнее</a>
+        </article>
+        <article class="card" data-group="pastes" data-feature="">
+          <div class="photo photo-img "><img src="img/spreadings/national.jpg" alt="Национальная с пряной свёклой" loading="lazy"></div>
+          <div class="card-title">Национальная с пряной свёклой</div>
+          <div class="card-meta">Народные намазки · 178 ккал на 100 г</div>
+          <a href="product.html?id=national" class="btn btn-primary btn-small">Подробнее</a>
+        </article>
+        <article class="card" data-group="pastes" data-feature="">
+          <div class="photo photo-img "><img src="img/spreadings/Kuban.jpg" alt="Кубанская с вяленым томатом и базиликом" loading="lazy"></div>
+          <div class="card-title">Кубанская с вяленым томатом и базиликом</div>
+          <div class="card-meta">Народные намазки · 160 ккал на 100 г</div>
+          <a href="product.html?id=kuban" class="btn btn-primary btn-small">Подробнее</a>
+        </article>
+        <article class="card" data-group="pastes" data-feature="">
+          <div class="photo photo-img "><img src="img/spreadings/Metropolitan.jpg" alt="Столичная с маринованными огурчиками" loading="lazy"></div>
+          <div class="card-title">Столичная с маринованными огурчиками</div>
+          <div class="card-meta">Народные намазки · 185 ккал на 100 г</div>
+          <a href="product.html?id=metropolitan" class="btn btn-primary btn-small">Подробнее</a>
+        </article>
+        <article class="card" data-group="pastes" data-feature="">
+          <div class="photo photo-img "><img src="img/spreadings/Siberian.jpg" alt="Сибирская со вкусом хрена" loading="lazy"></div>
+          <div class="card-title">Сибирская со вкусом хрена</div>
+          <div class="card-meta">Народные намазки · 214 ккал на 100 г</div>
+          <a href="product.html?id=siberian" class="btn btn-primary btn-small">Подробнее</a>
+        </article>
+        <article class="card" data-group="snacks" data-feature="">
+          <div class="photo photo-img "><img src="img/innocent-snacks/green-olives-and-couscous.jpg" alt="Зелёные оливки и кешью топпинг для брускетт" loading="lazy"></div>
+          <div class="card-title">Зелёные оливки и кешью топпинг для брускетт</div>
+          <div class="card-meta">Невинные закуски · 120 ккал на 90 г</div>
+          <a href="product.html?id=greenOlives" class="btn btn-primary btn-small">Подробнее</a>
+        </article>
+        <article class="card" data-group="snacks" data-feature="">
+          <div class="photo photo-img "><img src="img/innocent-snacks/dried-tomatoes-and-cheese.jpg" alt="Вяленые томаты и сыр топпинг для брускетт" loading="lazy"></div>
+          <div class="card-title">Вяленые томаты и сыр топпинг для брускетт</div>
+          <div class="card-meta">Невинные закуски · 350 ккал на 90 г</div>
+          <a href="product.html?id=driedTomatoes" class="btn btn-primary btn-small">Подробнее</a>
+        </article>
+        <article class="card" data-group="snacks" data-feature="">
+          <div class="photo photo-img "><img src="img/innocent-snacks/porcini-mushrooms.jpg" alt="Белые грибы топпинг для брускетт" loading="lazy"></div>
+          <div class="card-title">Белые грибы топпинг для брускетт</div>
+          <div class="card-meta">Невинные закуски · 236 ккал на 90 г</div>
+          <a href="product.html?id=porcini" class="btn btn-primary btn-small">Подробнее</a>
+        </article>
+        <article class="card" data-group="snacks" data-feature="">
+          <div class="photo photo-img "><img src="img/innocent-snacks/beetroot-and-basil.jpg" alt="Свёкла и базилик топпинг для брускетт" loading="lazy"></div>
+          <div class="card-title">Свёкла и базилик топпинг для брускетт</div>
+          <div class="card-meta">Невинные закуски · 282 ккал на 90 г</div>
+          <a href="product.html?id=beetroot" class="btn btn-primary btn-small">Подробнее</a>
+        </article>
+        <article class="card" data-group="snacks" data-feature="">
+          <div class="photo photo-img "><img src="img/innocent-snacks/basil-and-cashews.jpg" alt="Базилик и кешью топпинг для брускетт" loading="lazy"></div>
+          <div class="card-title">Базилик и кешью топпинг для брускетт</div>
+          <div class="card-meta">Невинные закуски · 590 ккал на 90 г</div>
+          <a href="product.html?id=basilCashews" class="btn btn-primary btn-small">Подробнее</a>
+        </article>
+        <article class="card" data-group="tofu" data-feature="sugar">
+          <div class="photo photo-img "><img src="img/tofu/kokos.jpg" alt="Тофу-пудинг кокосовый" loading="lazy"></div>
+          <div class="card-title">Тофу-пудинг кокосовый</div>
+          <div class="card-meta">Тофу-пудинги</div>
+          <a href="product.html?id=tofuCoconut" class="btn btn-primary btn-small">Подробнее</a>
+        </article>
+        <article class="card" data-group="tofu" data-feature="sugar">
+          <div class="photo photo-img "><img src="img/tofu/mango.jpg" alt="Тофу-пудинг манго-маракуйа" loading="lazy"></div>
+          <div class="card-title">Тофу-пудинг манго-маракуйа</div>
+          <div class="card-meta">Тофу-пудинги</div>
+          <a href="product.html?id=tofuMango" class="btn btn-primary btn-small">Подробнее</a>
+        </article>
+        <article class="card" data-group="tofu" data-feature="sugar">
+          <div class="photo photo-img "><img src="img/tofu/blueberry.jpg" alt="Тофу-пудинг черничный" loading="lazy"></div>
+          <div class="card-title">Тофу-пудинг черничный</div>
+          <div class="card-meta">Тофу-пудинги</div>
+          <a href="product.html?id=tofuBlueberry" class="btn btn-primary btn-small">Подробнее</a>
+        </article>
+        <article class="card" data-group="tofu" data-feature="sugar">
+          <div class="photo photo-img "><img src="img/tofu/chocolate.jpg" alt="Тофу-пудинг шоколадный" loading="lazy"></div>
+          <div class="card-title">Тофу-пудинг шоколадный</div>
+          <div class="card-meta">Тофу-пудинги</div>
+          <a href="product.html?id=tofuChocolate" class="btn btn-primary btn-small">Подробнее</a>
+        </article>
+        <article class="card" data-group="tofu" data-feature="sugar">
+          <div class="photo photo-img "><img src="img/tofu/vaniila.jpg" alt="Тофу-пудинг ванильный" loading="lazy"></div>
+          <div class="card-title">Тофу-пудинг ванильный</div>
+          <div class="card-meta">Тофу-пудинги</div>
+          <a href="product.html?id=tofuVanilla" class="btn btn-primary btn-small">Подробнее</a>
+        </article>
+        <article class="card" data-group="truffle" data-feature="sugar">
+          <div class="photo photo-img "><img src="img/new1.jpg" alt="Трюфель финиковый без сахара" loading="lazy"></div>
+          <div class="card-title">Трюфель финиковый без сахара</div>
+          <div class="card-meta">Трюфель</div>
+          <a href="product.html?id=truffle" class="btn btn-primary btn-small">Подробнее</a>
+        </article>
+      </div>
+      <p class="empty" id="catalogEmpty">По выбранным фильтрам ничего не найдено.</p>
+    </div>
+  </div>
+</main>
+<footer class="footer">
+  <div class="container">
+    <div>
+      <strong>ООО «Другой продукт»</strong><br>
+      г. Краснодар, проезд Майский, 16/3, помещение 3
+    </div>
+    <div class="footer-links">
+      <a href="tel:+78007377721">8 (800) 73 77 721</a><span>·</span>
+      <a href="mailto:info@drugproduct.ru">info@drugproduct.ru</a><span>·</span>
+      <a href="privacy.html">Политика конфиденциальности</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
