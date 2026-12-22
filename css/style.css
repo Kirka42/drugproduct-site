@@ -81,6 +81,7 @@ section { padding: 56px 0; }
 /* Hero */
 .hero { background: var(--cream); padding: 72px 0; }
 .hero .container { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+.hero h1 { text-wrap: balance; }
 .hero-lead { margin: 22px 0 34px; font-size: 18px; color: #4a4a4a; max-width: 480px; }
 .hero-actions { display: flex; gap: 16px; flex-wrap: wrap; }
 .photo {
